@@ -1,0 +1,24 @@
+public class ExpExample {
+    public static void main(String[] args) {
+        int[] inArray = {1, 3, 5};
+        System.out.println("Input array, inArray:");
+
+        // Print input
+        for (int num : inArray) {
+            System.out.print(num + " ");
+        }
+        System.out.println();
+
+        // Compute exponentials
+        double[] outArray = new double[inArray.length];
+        for (int i = 0; i < inArray.length; i++) {
+            outArray[i] = Math.exp(inArray[i]);   // e^x
+        }
+
+        // Print output
+        System.out.println("Output array:");
+        for (double value : outArray) {
+            System.out.println(value);
+        }
+    }
+}
